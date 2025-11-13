@@ -1,0 +1,29 @@
+.piano-center {
+    display: flex;
+    justify-content: center;
+}
+
+.piano-box, .piano {
+    display: flex;
+}
+
+.piano-white {
+    height: 200px;
+    width: 40px;
+    border: 1px solid black;
+    position: relative;
+}
+
+.piano-white:hover {
+    transition: all 0.2s ease;
+    background: gray;
+}
+
+.piano-nigger {
+    right: -30%;
+    height: 90px;
+    padding: 12px;
+    background: black;
+    position: absolute;
+    z-index: 5;
+}
